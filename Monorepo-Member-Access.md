@@ -1,6 +1,6 @@
 This is a page for keeping track of members with different levels of access to the Solana Labs monorepo.
 
-| GitHub User    | Discordid                     | Access Level |
+| GitHub User    | Discord ID                    | Access Level |
 |----------------|-------------------------------|--------------|
 | mvines         | mvines#6646                   | 3            |
 | CriesofCarrots | Tyera#6263                    | 3            |
